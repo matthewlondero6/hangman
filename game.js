@@ -15,7 +15,9 @@ class Game {
             'INTERFACE',
             'DATABASE',
             'NETWORK',
-            'SECURITY'
+            'SECURITY',
+            'WEBSITE',
+            'ACCOUNT'
         ];
         this.canvas = canvas;
         this.ctx = canvas.getContext('2d');
@@ -82,7 +84,7 @@ class Game {
         ctx.clearRect(0, 0, width, height);
 
         // Set drawing style
-        ctx.strokeStyle = '#333';
+        ctx.strokeStyle = '#ebe8e8';
         ctx.lineWidth = 3;
         ctx.lineCap = 'round';
 
